@@ -1,0 +1,11 @@
+[package]
+name = "ferrumvm_boot"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "FerrumVM UEFI boot manager with OS selection menu and cross-architecture VM launcher"
+
+[dependencies]
+ferrumvm_core = { path = "../ferrumvm_core" }
+uefi = { version = "0.36", features = ["alloc", "global_allocator", "logger", "panic_handler"] }
+log = "0.4"

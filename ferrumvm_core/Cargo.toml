@@ -1,0 +1,10 @@
+[package]
+name = "ferrumvm_core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "FerrumVM core: cross-architecture CPU emulation (x86_64, AArch64, RISC-V64, LoongArch64), memory management, and device emulation"
+
+[features]
+default = ["alloc"]
+alloc = []
